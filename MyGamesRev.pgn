@@ -1,3 +1,24 @@
+[Event "Cowley 1 vs Oxford City 2"]
+[Site "Rosehill Methodist Church"]
+[Date "2026.11.26"]
+[Round "-"]
+[White "David Robson"]
+[Black "Tom Symons-Jones"]
+[WhiteECF "1786"]
+[BlackECF "1681"]
+[Opening "Sicilian"]
+[Variation "Alapin"]
+[Result "0-1"]
+
+1. e4 c5 2. c3 d5 3. exd5 Nf6 4. Nf3 Nxd5 5. Bc4 Nc6 6. h3 g6 7. d4 cxd4 8.
+Nxd4 Bg7 9. Nb5 Nf6 10. Qxd8+ Kxd8 11. O-O a6 12. Rd1+ Bd7 13. Nd4 Nxd4 14.
+Rxd4 Ke8 15. Bg5 h6 16. Bxf6 Bxf6 17. Bxf7+ Kxf7 18. Rxd7 Rad8 19. Rxd8
+Rxd8 20. Na3 Rd2 21. Rb1 b5 22. Kf1 h5 23. g3 {? Ke1 is better} Bg7 24. Ke1 Bh6 25. Kf1 {? Rc1 is better} Kf6
+26. Re1 {?} Rxb2 27. Re2 Bd2 28. Kg2 Bxc3 29. Rxb2 Bxb2 {? Rc2 is better} 30. Nc2 a5 31. Kf3 Ke5
+32. Ke3 Kd5 33. Kd3 Kc5 34. f3 a4 35. Ne3 b4 36. Nc4 Bf6 37. Nd2 b3 38. a3
+Bb2 39. Nb1 Bxa3 40. Nxa3 Kb4
+0-1
+
 [Event "Banbury 1 vs Cowley 1"]
 [Site "Whately Hall Hotel, Banbury"]
 [Date "2026.11.19"]
@@ -17,6 +38,7 @@ Nxc1 h5 {?} 21. Bg3 {? Bxc3+} hxg4 22. Bxc6+ Kc8 23. Ne5 Bc2 24. Bd7+ Kd8 25. Bx
 32. Kf2 Rg2+ 33. Ke3 Bd5 34. c4 Bxc4 35. Bf3 Bxb3 36. Bxg2 Bxd1 37. Nf7+
 Ke8 38. Nxh8 Bc2 39. Bxb7 Kf8 40. Be4 Bb1 {??}
 1-0
+
 [Event "Cowley 1 vs Oxford University 2"]
 [Site "Rosehill Methodist Church"]
 [Date "2026.11.12"]
@@ -635,7 +657,7 @@ Nxc5 {??  Ne5 was level} 21. Nf6+
 [SubVariation "2 ... g6"]
 [Result "1-0"]
 
-1. e4 c5 2. c3 g6 3. d4 cxd4 4. cxd4 d5 5. e5 a6 6. Nc3 Nc6 7. Be3 Nh6 8.
+1. e4 c5 2. c3 g6 3. d4 cxd4 4. cxd4 d5 5. e5 a6 6. Nc3 Nc6 7. Be3 { Stockfish recommends h3} Nh6 8.
 Nge2 Nf5 9. Nf4 {9. Qd2 is more accurate} Nxe3 10. fxe3 e6 11. Be2 Bh6 12. O-O O-O 13. Qd2 b5 14. Nd1
 Qb6 15. Rf3 Bb7 16. Nf2 Rfd8 17. Ng4 Bg7 18. Raf1 Nxe5 19. dxe5 d4 20. Rh3
 dxe3 21. Qxe3 Qxe3+ 22. Rxe3 Rd2 23. Bf3 Bxf3 24. Rexf3 Rxb2 25. Nd3 {? a3 is better} Rxa2
